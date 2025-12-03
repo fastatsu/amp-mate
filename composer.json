@@ -1,0 +1,20 @@
+{
+    "name": "fastatsu/amp-mate",
+    "description": "AMPHP helpers",
+    "require": {
+        "amphp/amp": "^3",
+        "amphp/file": "^3",
+        "fastatsu/data-mate": "^1 || dev-main"
+    },
+    "license": [
+        "MIT"
+    ],
+    "autoload": {
+        "files": [
+            "src/functions/filesystem.php"
+        ],
+        "psr-4": {
+            "Fastatsu\\AmpMate\\": "src/"
+        }
+    }
+}

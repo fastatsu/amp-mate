@@ -4,7 +4,7 @@
     "require": {
         "amphp/amp": "^3",
         "amphp/file": "^3",
-        "fastatsu/data-mate": "^1 || dev-main"
+        "fastatsu/data-mate": "dev-dev@dev"
     },
     "license": [
         "MIT"
